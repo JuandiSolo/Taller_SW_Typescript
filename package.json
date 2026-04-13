@@ -1,0 +1,16 @@
+{
+  "name": "taller-typescript",
+  "version": "1.0.0",
+  "description": "jeje",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "run"
+  },
+  "keywords": [],
+  "dependencies": {
+    "typescript": "^6.0.2"
+  }
+}
